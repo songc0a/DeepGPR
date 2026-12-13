@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "package": "DeepGPR",
-  "total_downloads": 3868,
+  "total_downloads": 3871,
   "first_tracked_date": "2026-04-15",
-  "last_tracked_date": "2026-12-11",
+  "last_tracked_date": "2026-12-12",
   "package_first_release_date": "2026-04-15",
   "history_complete": true,
   "tracking_method": "persistent_daily_history",
@@ -249,7 +249,8 @@
     "2026-12-08": 0,
     "2026-12-09": 0,
     "2026-12-10": 3,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-12": 3
   },
-  "updated_at": "2026-12-12T18:04:02Z"
+  "updated_at": "2026-12-13T17:32:54Z"
 }
